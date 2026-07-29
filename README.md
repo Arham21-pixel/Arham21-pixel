@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=180&section=header&text=Hey%20there,%20I'm%20Arham%20%F0%9F%90%B7&fontSize=42&fontColor=38bdf8&animation=twinkling" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=180&section=header&text=Hey%20there,%20I'm%20Arham%20%F0%9F%91%8B&fontSize=42&fontColor=38bdf8&animation=twinkling" width="100%" alt="Header Banner" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vcenter=true&width=650&lines=3rd-Year+B.Tech+AI+%26+Data+Science+%40+Vishwakarma+Univ;1X+Hackathon+Winner+%F0%9F%8F%86+%7C+Dev+Intern+%40NxtGenSec;VP+%40+NextGen+AI+Club+%7C+GSSoC+'26+Contributor;Building+Agentic+AI%2C+Full-Stack+SaaS+%26+ML+Pipelines" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vcenter=true&width=680&lines=3rd-Year+B.Tech+AI+%26+Data+Science+%40+Vishwakarma+Univ;1X+Hackathon+Winner+%F0%9F%8F%86+%7C+Dev+Intern+%40NxtGenSec;VP+%40+NextGen+AI+Club+%7C+GSSoC+'26+Contributor;Building+Agentic+AI%2C+Full-Stack+SaaS+%26+ML+Pipelines" alt="Typing SVG" />
   </a>
 
-  <br />
+  <br /><br />
 
   <p>
     <a href="https://linkedin.com/in/arham-boonlia21"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -20,57 +20,56 @@
 
 - 🎓 **Education:** 3rd-Year B.Tech Student in **Artificial Intelligence & Data Science** at **Vishwakarma University, Pune**
 - 💼 **Current Roles:** 
-  - **Vice President** @ [NextGen AI Club](https://github.com/Arham21-pixel) (VU) — Organization lead for events like *CodeHunt 2026*, *NEP Saarthi Debate*, and *Hackers Occupied Pune* (with Genesis).
-  - **Dev Intern** @ **NxtGenSec** — Working across cybersecurity automation & full-stack web development.
+  - **Vice President** @ [NextGen AI Club](https://github.com/Arham21-pixel) (VU) — Lead organizer for *CodeHunt 2026*, *NEP Saarthi Debate*, and *Hackers Occupied Pune* (with Genesis).
+  - **Dev Intern** @ **NxtGenSec** — Cybersecurity automation & full-stack web engineering.
   - **Contributor** @ **GSSoC '26** (Open Source Track).
-- 🎯 **Focus Areas:** Agentic AI Frameworks (LangGraph, Multi-Agent RAG), Real-Time ML Systems (MIMIC-IV ICU Analytics), and SaaS Engineering.
-- 💡 **Fun Fact:** When I'm not tuning hyperparameters or orchestrating AI agents, I'm competing in national hackathons or designing ASCII art!
+- 🎯 **Focus Areas:** Agentic AI Frameworks (LangGraph, Multi-Agent RAG), Real-Time ML Systems (ICU MIMIC-IV Analytics), and AI SaaS Infrastructure.
+- 💡 **Fun Fact:** When I'm not tuning neural networks or orchestrating AI agents, I'm competing in national hackathons or coding custom ASCII art!
 
 ---
 
-## 📸 ASCII Me
+## 📸 Sketch Portrait & Photo
 
 <details>
-<summary><b>Click to expand ASCII Portrait</b></summary>
+<summary><b>📸 Click to expand Sketch Portrait & Photo</b></summary>
 <br />
 
+<div align="center">
+  <img src="assets/arham-photo.jpg" width="320" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" alt="Arham Portrait Photo" />
+  <p><i>Arham · 3rd-Year AI & Data Science @ Vishwakarma University</i></p>
+</div>
+
 ```text
-1){]}z/))1]]{C/|)(1?1Xf||(){\J/\||1[(Yj///|{tJ/\/|){/Uffft/\xJ|ff/((jCxjrjjtXXft
-1){]}c|11{]?1C\((({?1Xt||()}tJ\\(({]|Yft//|{fJ/\t\|1tUffft/|nU\jft|)rCxjrfj/Xztf
-)){[{c|)1{]?)C|())}?)Xt\|(){fU\\|(1]\Yf///\{fUt\t/|1tUfjff/|uU/fft\(rJxrjjr/Xctt
-11}]1z|(){]?(C((11[-(Xt||(){fY/\||1[tXt//t|{rUt\//|1fJrjrft|vY/fft\(xJrffjj/Xv/f
-)1}]1c(()}[?|J(()1}-\Xf||(){rY|\\|{[tXffft\1xUt//t\1rUjjrf/\zY/tft\(nJjfjrjtYu/f
-()}?)z((){[-\J(())[?/Xt||(1{xX|\\|1[fXftft|1nYt///\1rUjjjft|XX/tft\|uCjjrrrtJu/t
-()}](c((1}]_/U(()1]-tzf\/|1{nX\//\1}rXffjf/1vY///t/1nYffjjf|YX/tff//vJrrrrxfCutj
-(1[?|c)(1}?_fY)()1]-fzt|\(){uz\/\\1}xXjjrrf)zX/fjjt(uUjjrrftJXtfjfttzJjrrxxfQutj
-(1[_\c)(1}?-jX((()[-rzt\\(){vz/ttjrrCmZwdhahodqa**qjcJrrxxrfCYtrrrftzJrrrxnfQu/j
-(1]_/v((1}?_rX(()1[-xXj\/|(1XXxJkM8&8%B@@@$@@$$$@@@MbZvnvunrQYtjxrjfYJrrxuuj0utj
-({]-fv((1}--nz(|(1[-nzf////uwh#W%@888B@%B@BBBBBBBBB88kYzvuu0YfjrjjjJJxxuvvrOv/j
-|1[_jv|({}?_vc(\()]-vXft\\vwM&888B8&%B8BBB@$$B%8B@$@@$$WqYccZUfrunnxCJxnuvvxZc/r
-|{]_xv|)}[?_cz\|()]-zYrtvv0aM#M8B@B@@@%%@@@BBB$@@$@B%@$$$bXXmCrruuuxLJrnvvvxmz/r
-({]-uv|){}?+Xz/\|)}?XJnxLOZ*##WB@@@@8*bpbkho##MM&%@$@$@@$BOUqQrruuvu0LjxvvvxwYtj
-(1[_vn|)1}]_Cc//|([?JJucp#M&8B%&&WokdpmJQJQqh**ahk#@$$@$$$h0bZxnvczvZCrxcccupJtj
-(1]_vn/){}?_Lct/|1[]CJuuw*&MW8%ZYxnXOhbOujzCdo*hw0CZ*$$$@B%hhZxuzzzvmCrucccvbL/r
-(1[?zx/)1[?_Qvt\|1[[CUvQhMM88%#r1\YXLp0z|{\x0pkhmqJvO@$$@@$#h0ncXYYYpCrvczzvkCtr
-){??Xx\){[--0vt\|1]}QUYW@B8kChb|}{1|//|[__{|fzzzcuunzMB%$@hpa0nzYJJCdCnczXzchCtr
-)}??Yx|1{[--0vf/|1]}QJnJa8@J}Xb1++_-]{)[urfCvvcrtt/\rhkQ*&qpaQvXUCJCbCncXXzzaCjx
-){]]Ux|){[??0ut/\)[{0Yuxc#$ujJJf_~~+[|fxuzUCQJUcf\|\uhdJ0hppaQvXJCCLbCncXXzzaCjx
-)}][Jr|){}]?Quf/\1[{QXuxfCaX|1}/}+~~)nuttjnccY0Qx||tccLJCdpqaCcXJCCQbJuzUJJU*Jjx
-)}]}Jf|11{]-Lnft\1[{0YuxrffOp0pa|+~+{()]{/rnuxzcr\/tmpLJZppqhJzXJCCQkJvXJCCJ*Jrn
-)}]}Jf|1{}]-Cnf/\)[{0Yvxrj|uoW88O}__-__?{|jxrffffttJB%kmmqqwbYzXCLCQkCcXJCJC*Uxv
-)}?}Cf|)1{]?Juf//([10Yvnxj|rpq*BZ((1[-+-{(/jf//jnvX8$%odmwwmdzzYLLCQkUcXJCCLoYuv
-)}?}Cf\(){?-Uxft/(})0Xunxj|jOcw@Q{}{)))|frxnvuvzvuCB%adkmwwmdzzYLLCQhJzYCLCQazuv
-)}?}Cf\(){?-Xxft/(}(Ozunxj|rOzmWQ)]-??]1tnuuxrxrxrYqoQLOZwwmdcXUCCCQkUcUCLCQkunc
-){?{Cf\()}??zxjft(}|Oznxxj|rO0h/(___+++?}(tft/tfjfCqa00ZwqqmdcXJLLC0kYzUCLLOdxnc
-1}-{Cj\()}]?Xnrrf|{\OYvuuj|v*8w I{-__~~_})|\|\ff/n#&#OOmqpqwpzYCQQLOkXXJLQL0dxuz
-)}-1Cf\|(1]]Uuxxf|1tOXcvuucdo#p^ ~n/(}]]1(|||trxza@%8WMW#ohddXUCQQQmhXXJQQLOdxuX
-)[_)Lj/\(1[{Lvxxt(1fw0Zphhhaa*a<  +cnrjjjrrxxuY0po888%B$$$$B8M*oabwqoYXCQ0QOkuvY
-1[_(Lj/|()]|OcvXJQmb#WMWMhhhaa#/   !xxuvcXzx/jf{]x&888%B@$$$@@@@@@B8&p000O0ZovvX
-1[-|Lj\(1)1cdqbhoo#&&**#*ahhao#u    "/ruj-ii:'l_)O8888%BB$$$@BBBBBBBB@B&*hmpMzvY
-1[-|LjfnYOpkkkkbk#&Moh*ooahaaao0`  ".>un<."I!lll>q8888%B@@@$$@BBBBBBBBBB@BB8&XvU
-1[-\O0wpppppdppbM&*hbbhahhbbhhhh_.:;:'ju` .^!iIl-o&88888%%B@$$$BBBBBBBBBB@@%%mcJ
-{[_\wpbmmqppqwpMWhdddbbbkdbbkhkaJI"   ;?. ";;'!I(W&88888%%%B@$$$BBBBBBBB@@%88aYC
-{[_\OOwmqbdwmwo&kqqqpddbbddkkkkbk+      .^:` ^l^z&&&8888%%%B%@$$@B%B@@@@@B%888h0
+WMW&WW%WW%%W@W8%WW*      .        :WWWWWWW&W&MWWWWWWWWWM
+W%WWW@%%WWWW%8WWWW+               -WWWWWWWWWWWWWWWWWWWW&
+WW&-%8WWWWWW-$WWWW'                #=%#@WWWWWWWWWWWWWWWM
+W&&WW8W+WM%- ;-;;&'               '+:%&+  =.      :  %$+
+WWMMM  :M'  '    $                .';''8WWWW=.-.; .  - .
+@%8$&&#.WW#8.=   $.                '    WWWWW&       ..'
+'-W@WW%WWWWW ';                .:  ::-  '8*WWW':' '    -
+ # =W :W+WW$=*                    MWWW;     ::+%  ;.'  ;
+   W8.W= 8M;;                      WWW= ';;-: #-  . .   
+  ::: :                            @W   ;@ .;           
+         +             .    .'-      *-                 
+                       WW;   '#@     :8WW*       : .    
+                '.  :'=MWMWWWWMW*      .%##@     $-+M*. 
+                .=+$&:  ..$W%&&&+ 8' .&WM&MWWW8$WMW$=WW=
+         *+   .  :;-   ;#W$+.+$W$=&-. '   +*@$+&WMWW$+W8
+      8@;'        ;:. :---%8&%@8;     ' -;';=--%*##WW#8W
+                   :;--=#WMWWW#%      -&M.             :
+             ';    . ....'.-+--$   .';                  
+ .    .       '    '....;-=+*=@8    :'$W'=              
+    =              '::::-****#M8 @=   '# -  ;'; '       
+                    '::';+**#$%W;.$%+@$*;; MWWW;#W     .
+       =+#8W.        .:=====@@#@*'**:MWWWWWWWW$=;W.   ;#
+   :WWWWWW@%      '=   -*;;#MWWMW:=+:WWWWWWWWWWWW&-:;  -
+;@WWWWWWWWWW%      WW**-+MM&88WWW$;#:8WWWWWWWWWWWWWWWWW$
+WWWWMWWWW8WWW@#*: ;%&WWWWWMWWWM&&$=*;8WWWWWWWWWWWWWWWWWW
+WWWWMWWWWWWWW$$WWW&@%%@@8WW$=W&WMWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWMW$WWWWWWWWWWWWWMM;WMWWWWWWWWWWWWWWWWWWWWWW   
+WWWWWWWWWWW#WWWWWWWWWWWWW#WW@WWWWWWWWWWWWWWWWWWWWWWWWW  
+WWW$WWWW$&WW8WWWWWWWWWWWW-WWWWWWWWWWWWWWWWWWWWWWWWWWWWW%
+WWWWMWWW&WMWWWWWWWWWWMWWWWWW8WWWWWWWWWWWWWWWWWWWWWWWWWWW
 ```
 </details>
 
