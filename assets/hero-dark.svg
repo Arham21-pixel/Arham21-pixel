@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" fill="none">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="839" height="199" rx="12" />
+    </clipPath>
+    <linearGradient id="edge-fade" x1="500" y1="0" x2="840" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.03" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card surface -->
+  <rect x="0.5" y="0.5" width="839" height="199" rx="12" fill="#0B0D14" stroke="#EEF0F5" stroke-opacity="0.10" />
+
+  <!-- Subtle architectural graph motif on the calm right side -->
+  <g clip-path="url(#card-clip)">
+    <!-- Subtle vertical hairlines on 48px rhythm -->
+    <line x1="576" y1="0" x2="576" y2="200" stroke="#EEF0F5" stroke-opacity="0.04" />
+    <line x1="672" y1="0" x2="672" y2="200" stroke="#EEF0F5" stroke-opacity="0.04" />
+    <line x1="768" y1="0" x2="768" y2="200" stroke="#EEF0F5" stroke-opacity="0.04" />
+    <line x1="528" y1="64" x2="840" y2="64" stroke="#EEF0F5" stroke-opacity="0.04" />
+    <line x1="528" y1="136" x2="840" y2="136" stroke="#EEF0F5" stroke-opacity="0.04" />
+
+    <!-- Graph RAG / telemetry edges -->
+    <path d="M592 140 L656 76 L732 108 L792 52" stroke="url(#edge-fade)" stroke-width="1.5" fill="none" />
+    <path d="M656 76 L712 44 L792 52" stroke="#EEF0F5" stroke-opacity="0.10" stroke-width="1" fill="none" />
+    <path d="M592 140 L680 152 L732 108 L804 144" stroke="#EEF0F5" stroke-opacity="0.08" stroke-width="1" fill="none" />
+
+    <!-- Graph nodes -->
+    <circle cx="592" cy="140" r="3" fill="#11141C" stroke="#EEF0F5" stroke-opacity="0.30" stroke-width="1.5" />
+    <circle cx="656" cy="76" r="3.5" fill="#11141C" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.5" />
+    <circle cx="712" cy="44" r="2.5" fill="#11141C" stroke="#EEF0F5" stroke-opacity="0.25" stroke-width="1.2" />
+    <circle cx="732" cy="108" r="3" fill="#11141C" stroke="#EEF0F5" stroke-opacity="0.35" stroke-width="1.5" />
+    <circle cx="680" cy="152" r="2.5" fill="#11141C" stroke="#EEF0F5" stroke-opacity="0.20" stroke-width="1.2" />
+    <circle cx="804" cy="144" r="2.5" fill="#11141C" stroke="#EEF0F5" stroke-opacity="0.20" stroke-width="1.2" />
+    <circle cx="792" cy="52" r="4" fill="#38BDF8" />
+  </g>
+
+  <!-- Signature status row -->
+  <circle cx="38" cy="44" r="3.5" fill="#38BDF8" />
+  <text x="50" y="48" fill="#7A8296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.02em">
+    Pune, IN · B.Tech AI &amp; Data Science · Vishwakarma University
+  </text>
+
+  <!-- Primary identity -->
+  <text x="36" y="100" fill="#EEF0F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="36" font-weight="500" letter-spacing="-0.02em">
+    Arham Boonlia
+  </text>
+
+  <!-- Concrete positioning line -->
+  <text x="36" y="132" fill="#A3A9B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    Building agentic AI systems, real-time ML pipelines, and full-stack software.
+  </text>
+
+  <!-- Quiet role metadata -->
+  <text x="36" y="166" fill="#7A8296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    Dev Intern @ NxtGenSec  ·  VP @ NextGen AI Club  ·  GSSoC '26 Contributor
+  </text>
+</svg>
